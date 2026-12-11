@@ -37,6 +37,6 @@ Each session owns exactly one `chal/*` branch. Merge back to `main` when solved.
 
 ## Status
 
-- Solved: 0 / 51
+- Solved: 45 / 51
 
 See `CHALLENGES.md` for the triage and recommended start order.
